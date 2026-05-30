@@ -10,7 +10,7 @@ import "@chainlink/contracts/src/v0.8/shared/interfaces/AggregatorV3Interface.so
  * @notice Trava tokens MARE em troca de recompensas e peso de voto na DAO.
  * @dev Taxa anual ajustada dinamicamente via feed Chainlink ETH/USD (Sepolia).
  * Protegido contra reentrancy. Segue padrão Checks-Effects-Interactions.
- * Autora: Carol Lubalu
+ * Autora: Caroline Lopes
  */
 interface IMareToken {
     function transferFrom(address from, address to, uint256 amount) external returns (bool);
